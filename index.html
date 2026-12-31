@@ -366,7 +366,7 @@ body.tapped .ring{animation:none;opacity:0}
     <div class="cakeFrame">
       <div class="cakeGlow"></div>
       <img class="cakePhoto" src="cake.jpg" alt="">
-      <div class="topper" aria-hidden="true">
+      <div class="topper">
         <span class="topperStick l"></span><span class="topperStick r"></span>
         <div class="topperCard"><span>مريم و أنس</span></div>
       </div>
@@ -568,12 +568,14 @@ body.tapped .ring{animation:none;opacity:0}
       letter.classList.remove('on');
       letter.classList.remove('closing');
       if (!cWrap.children.length) buildCandles();
+      cake.setAttribute('aria-hidden','false');
       cake.classList.add('on');
       window.scrollTo(0, 0);
     }, 430);
   });
 
   backBtn.addEventListener('click', function(){
+    cake.setAttribute('aria-hidden','true');
     cake.classList.remove('on');
     letter.classList.add('on');
     resetCake();

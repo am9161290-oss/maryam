@@ -10,16 +10,16 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maryam 🌹">
 <meta property="og:description" content="">
-<meta property="og:url" content="https://am9161290-oss.github.io/maryam/?v=9">
-<meta property="og:image" content="https://am9161290-oss.github.io/maryam/og2.jpg">
+<meta property="og:url" content="https://am9161290-oss.github.io/maryam/?v=10">
+<meta property="og:image" content="https://am9161290-oss.github.io/maryam/og3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Maryam 🌹">
-<meta name="twitter:image" content="https://am9161290-oss.github.io/maryam/og2.jpg">
+<meta name="twitter:image" content="https://am9161290-oss.github.io/maryam/og3.jpg">
 <meta name="theme-color" content="#080507">
 <link rel="preload" href="amiri.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="cake.jpg" as="image">
+<link rel="preload" href="bouquet.webp" as="image">
 <link rel="preload" href="rose.jpg" as="image">
 <link rel="preload" href="paper.jpg" as="image">
 <style>
@@ -193,93 +193,35 @@ body.locked{overflow:hidden}
 @keyframes heartBeat{0%,100%{transform:scale(1)}9%{transform:scale(1.07)}18%{transform:scale(1)}27%{transform:scale(1.04)}36%{transform:scale(1)}}
 @keyframes heartRing{0%,58%{opacity:0;transform:scale(.92)}70%{opacity:.6}100%{opacity:0;transform:scale(1.22)}}
 
-/* ---------- birthday cake ---------- */
-#cake{display:none;position:relative;z-index:12;box-sizing:border-box;min-height:100vh;min-height:100svh;
-  padding:14px 14px calc(26px + env(safe-area-inset-bottom));
-  flex-direction:column;align-items:center;justify-content:center;gap:8px}
-#cake.on{display:flex}
+/* ---------- bouquet scene ---------- */
+#bouquet{display:none;position:relative;z-index:12;box-sizing:border-box;min-height:100vh;min-height:100svh;
+  padding:18px 14px calc(28px + env(safe-area-inset-bottom));
+  flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#bouquet.on{display:flex}
 #letter.closing{opacity:0;transform:scale(.985);transition:opacity .42s ease,transform .42s ease}
-.cakeStage{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;
-  width:100%;max-width:440px;animation:cakeIn .9s cubic-bezier(.2,.8,.25,1) both}
-@keyframes cakeIn{from{opacity:0;transform:translateY(16px) scale(.975)}to{opacity:1;transform:none}}
-.cakeFrame{position:relative;width:106%;margin-inline:-3%;font-size:clamp(9px,2.7vw,14px)}
-.cakeGlow{position:absolute;left:-10%;right:-10%;top:0;bottom:6%;border-radius:50%;z-index:0;pointer-events:none;
-  background:radial-gradient(closest-side,rgba(180,45,42,.24),rgba(110,18,28,.09) 56%,rgba(0,0,0,0) 78%);
-  transition:background 1.4s ease}
-.cakePhoto{position:relative;z-index:1;display:block;width:100%;height:auto;
-  -webkit-mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%),
-    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%),
-    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%);
-  mask-composite:intersect}
-
-.topper{position:absolute;left:50%;top:48.6%;width:27%;height:14.6%;
-  transform:translate(-50%,-100%);z-index:1;pointer-events:none}
-.topperCard{position:absolute;inset:0 0 19% 0;border-radius:3px;display:grid;place-items:center;
-  background:linear-gradient(180deg,#fffbf3,#f4e6c8 55%,#e9d6b2),
-    repeating-linear-gradient(90deg,rgba(160,120,70,.05) 0 2px,rgba(0,0,0,0) 2px 5px);
-  background-blend-mode:normal,multiply;
-  box-shadow:0 6px 14px rgba(0,0,0,.5),inset 0 0 0 1px rgba(150,110,70,.45);
-  transform:rotate(-2.2deg)}
-.topperCard span{font-size:1.34em;line-height:1;color:#6b2417;white-space:nowrap}
-.topperStick{position:absolute;bottom:0;width:2px;height:36%;border-radius:1px;
-  background:linear-gradient(90deg,#7d6436,#f0dcae,#7d6436)}
-.topperStick.l{left:33%}
-.topperStick.r{right:33%}
-
-.candle{position:absolute;width:1.75%;height:15%;transform:translate(-50%,-100%);z-index:5;
-  background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none;
-  touch-action:manipulation}
-.candle .stick{position:absolute;left:0;right:0;top:28%;bottom:0;border-radius:2px 2px 1px 1px;
-  background:linear-gradient(90deg,#9b855f 0%,#d9c39a 18%,#f6e8cd 38%,#fef8ea 52%,#eddbb8 70%,#bda87f 88%,#8a7454 100%);
-  box-shadow:0 1px 5px rgba(0,0,0,.5),inset 0 0 5px rgba(255,225,170,.45)}
-.candle .stick::before{content:"";position:absolute;left:-16%;right:-16%;top:-3px;height:6px;border-radius:50%;
-  background:linear-gradient(180deg,#fffaf2,#d3bf9e);box-shadow:0 1px 3px rgba(0,0,0,.4)}
-.candle .wick{position:absolute;left:50%;top:19%;width:2px;height:12%;transform:translateX(-50%);
-  background:linear-gradient(180deg,#1a140f,#0a0705);border-radius:1px;z-index:2}
-.candle .flame{position:absolute;left:50%;bottom:65%;width:275%;transform:translateX(-50%);
-  transform-origin:50% 90%;pointer-events:none;transition:opacity .5s ease,transform .5s ease}
-.candle .flame img{display:block;width:100%;height:auto;transform-origin:50% 92%;
-  animation:flick 2.4s ease-in-out infinite}
-@keyframes flick{0%,100%{transform:scale(1) rotate(-1.2deg);opacity:1}
-  30%{transform:scale(1.05,1.08) rotate(1.4deg);opacity:.94}
-  58%{transform:scale(.96,1.01) rotate(-2.2deg);opacity:1}
-  80%{transform:scale(1.02,.98) rotate(.8deg)}}
-.candle .base{position:absolute;left:50%;bottom:-3%;width:320%;height:24%;transform:translateX(-50%);
-  border-radius:50%;pointer-events:none;filter:blur(.6px);
-  background:radial-gradient(closest-side,rgba(28,10,6,.6),rgba(28,10,6,0) 76%)}
-.candle .pool{position:absolute;left:50%;bottom:-9%;width:620%;height:105%;transform:translateX(-50%);
-  border-radius:50%;mix-blend-mode:screen;pointer-events:none;transition:opacity .8s ease;
-  background:radial-gradient(closest-side,rgba(255,180,95,.55),rgba(255,150,70,.17) 46%,rgba(255,140,60,0) 78%)}
-.candle .smoke{position:absolute;left:50%;bottom:65%;width:1px;height:1px;pointer-events:none}
-.candle .ring{position:absolute;left:50%;bottom:-9%;width:440%;height:66%;transform:translateX(-50%);
-  border-radius:50%;border:1px solid rgba(255,206,152,.5);opacity:0;pointer-events:none;
-  animation:ringPulse 3.6s ease-out infinite;animation-delay:var(--d,0s)}
-@keyframes ringPulse{0%{opacity:0;transform:translateX(-50%) scale(.62)}16%{opacity:.62}
-  60%{opacity:0;transform:translateX(-50%) scale(1.5)}100%{opacity:0}}
-body.tapped .ring{animation:none;opacity:0}
-.candle.out .flame{opacity:0;transform:translateX(-50%) scale(.3) translateY(4px)}
-.candle.out .pool{opacity:0}
-.puff{position:absolute;left:0;bottom:0;border-radius:50%;opacity:0;
-  background:radial-gradient(circle,rgba(228,222,214,.8),rgba(200,193,186,0) 72%);
-  filter:blur(1.4px);animation:smokeUp 2.1s ease-out forwards}
-@keyframes smokeUp{0%{opacity:0;transform:translate(-50%,0) scale(.55)}
-  15%{opacity:.8}100%{opacity:0;transform:translate(calc(-50% + var(--sx,6px)),-340%) scale(2.1)}}
-
-.cakeLine{margin:0;text-align:center;font-size:clamp(16px,4.6vw,20px);color:#ffe9d2;
-  opacity:0;transform:translateY(10px);transition:opacity 1s ease .3s,transform 1s ease .3s;
-  text-shadow:0 0 18px rgba(255,150,90,.5),0 2px 10px rgba(0,0,0,.7)}
-.cakeStage.done .cakeLine{opacity:1;transform:none}
-.cakeStage.done .cakeGlow{background:radial-gradient(closest-side,rgba(255,168,98,.32),rgba(150,40,40,.12) 58%,rgba(0,0,0,0) 80%)}
+.bouquetStage{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;
+  width:100%;max-width:440px;animation:bouquetIn .9s cubic-bezier(.2,.8,.25,1) both}
+@keyframes bouquetIn{from{opacity:0;transform:translateY(16px) scale(.975)}to{opacity:1;transform:none}}
+.bouquetFrame{position:relative;width:min(92vw,430px);display:flex;align-items:center;justify-content:center;
+  isolation:isolate}
+.bouquetGlow{position:absolute;inset:3% -8%;border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(180,22,42,.28),rgba(100,9,28,.10) 58%,rgba(0,0,0,0) 82%)}
+.bouquetPhoto{position:relative;display:block;width:100%;height:auto;max-height:72svh;object-fit:contain;
+  filter:drop-shadow(0 24px 38px rgba(0,0,0,.58))}
+.bouquetTag{position:absolute;left:50%;top:69.4%;width:max-content;min-width:42%;max-width:70%;
+  transform:translateX(-50%) rotate(-3deg);z-index:2;padding:5px 12px 7px;text-align:center;
+  color:#5b281a;font-size:clamp(14px,4.1vw,18px);line-height:1.2;white-space:nowrap;
+  background:linear-gradient(145deg,#fff8e9,#ead8b5 58%,#f8edda);
+  border:1px solid rgba(123,83,49,.38);border-radius:2px;
+  box-shadow:0 5px 12px rgba(0,0,0,.35),inset 0 0 0 2px rgba(255,255,255,.34)}
+.bouquetTag::before{content:"";position:absolute;left:50%;top:-20px;width:1px;height:21px;
+  background:linear-gradient(180deg,#9c8050,#d7bd8a);transform:rotate(13deg);transform-origin:bottom}
+.bouquetTag::after{content:"";position:absolute;left:50%;top:3px;width:4px;height:4px;border-radius:50%;
+  background:#9d7750;box-shadow:0 1px 1px rgba(0,0,0,.35)}
 .backBtn{margin-top:2px;padding:9px 20px;border-radius:999px;font-family:inherit;font-size:14px;
   color:rgba(255,240,225,.78);background:rgba(255,255,255,.055);
   border:1px solid rgba(255,255,255,.13);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .backBtn:active{background:rgba(255,255,255,.12)}
-.spark{position:absolute;width:var(--sz,4px);height:var(--sz,4px);border-radius:50%;z-index:4;
-  background:radial-gradient(circle,#ffe6b8,rgba(255,190,120,0) 70%);
-  animation:sparkle 2.6s ease-in-out infinite;pointer-events:none;opacity:0}
-@keyframes sparkle{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:.95;transform:scale(1)}}
 
 /* ---------- petals ---------- */
 #petals,#petalsFar{position:fixed;inset:0;pointer-events:none;overflow:hidden}
@@ -303,7 +245,7 @@ body.tapped .ring{animation:none;opacity:0}
 @media (prefers-reduced-motion:reduce){
   .petal{display:none}
   .env,.peek,.flap,.paper,.hero img{transition:none!important}
-  .candle .flame img,.candle .ring,.heartBtn,.heartBtn::after,.cakeStage{animation:none!important}
+  .heartBtn,.heartBtn::after{animation:none!important}
 }
 </style>
 </head>
@@ -354,25 +296,20 @@ body.tapped .ring{animation:none;opacity:0}
         <p>كل سنة وإنت أجمل حاجة في حياتي.<br>بحبك</p>
         <p class="end">وخلينا نرجع لأحلى ذكرياتنا ♡</p>
       </div>
-      <button class="heartBtn" id="toCake" type="button" aria-label="افتحي التورتة">
+      <button class="heartBtn" id="toBouquet" type="button" aria-label="افتحي البوكيه">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.9C6.5 17.1 3 13.6 3 9.8 3 7.1 5.1 4.9 7.7 4.9c1.8 0 3.3 1 4.3 2.6 1-1.6 2.5-2.6 4.3-2.6C18.9 4.9 21 7.1 21 9.8c0 3.8-3.5 7.3-9 11.1z"/></svg>
       </button>
     </div>
   </div>
 </main>
 
-<section id="cake" aria-hidden="true">
-  <div class="cakeStage" id="cakeStage">
-    <div class="cakeFrame">
-      <div class="cakeGlow"></div>
-      <img class="cakePhoto" src="cake.jpg" alt="">
-      <div class="topper">
-        <span class="topperStick l"></span><span class="topperStick r"></span>
-        <div class="topperCard"><span>مريم و أنس</span></div>
-      </div>
-      <div class="candles" id="candles"></div>
+<section id="bouquet" aria-hidden="true">
+  <div class="bouquetStage">
+    <div class="bouquetFrame">
+      <div class="bouquetGlow"></div>
+      <img class="bouquetPhoto" src="bouquet.webp" alt="بوكيه من الورود الحمراء">
+      <div class="bouquetTag">مريم و أنس</div>
     </div>
-    <p class="cakeLine" id="cakeLine">كل سنة وإنتي طيبة يا مريم 🤍</p>
     <button class="backBtn" id="backBtn" type="button">رجوع للرسالة</button>
   </div>
 </section>
@@ -478,107 +415,27 @@ body.tapped .ring{animation:none;opacity:0}
   stage.addEventListener('click', showLetter);
   document.addEventListener('keydown', function(e){ if (done) return; if (e.key === 'Enter' && document.activeElement !== pw) showLetter(); });
 
-  /* ---------- birthday cake ---------- */
-  var cake    = document.getElementById('cake');
-  var cakeSt  = document.getElementById('cakeStage');
-  var cWrap   = document.getElementById('candles');
-  var cakeLine= document.getElementById('cakeLine');
+  /* ---------- bouquet scene ---------- */
+  var bouquet = document.getElementById('bouquet');
   var backBtn = document.getElementById('backBtn');
-  var toCake  = document.getElementById('toCake');
-  var CANDLES = [
-    {x:17.5, y:50.6, h:11.4},
-    {x:27.0, y:49.6, h:12.4},
-    {x:34.0, y:49.2, h:13.0},
-    {x:66.0, y:49.2, h:13.0},
-    {x:73.0, y:49.6, h:12.4},
-    {x:82.5, y:50.6, h:11.4}
-  ];
-  var lit = 0;
+  var toBouquet = document.getElementById('toBouquet');
 
-  function buildCandles(){
-    cWrap.innerHTML = '';
-    lit = 0;
-    for (var i = 0; i < CANDLES.length; i++) {
-      var c = CANDLES[i];
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'candle';
-      b.style.left   = c.x + '%';
-      b.style.top    = c.y + '%';
-      b.style.height = c.h + '%';
-      b.style.setProperty('--d', (i * 0.34).toFixed(2) + 's');
-      b.setAttribute('aria-label', 'اطفي الشمعة');
-      b.innerHTML = '<span class="pool"></span><span class="base"></span><span class="stick"></span><span class="wick"></span>' +
-        '<span class="flame"><img src="flame.png" alt="" draggable="false"></span>' +
-        '<span class="smoke"></span><span class="ring"></span>';
-      b.addEventListener('click', function(ev){ ev.preventDefault(); blow(this); });
-      cWrap.appendChild(b);
-      lit++;
-    }
-  }
-
-  function blow(el){
-    if (!el || el.classList.contains('out')) return;
-    el.classList.add('out');
-    document.body.classList.add('tapped');
-    var sm = el.querySelector('.smoke');
-    if (sm) {
-      for (var k = 0; k < 5; k++) {
-        var p = document.createElement('i');
-        var sz = 7 + Math.random() * 8;
-        p.className = 'puff';
-        p.style.width = sz.toFixed(0) + 'px';
-        p.style.height = sz.toFixed(0) + 'px';
-        p.style.setProperty('--sx', (Math.random() * 26 - 13).toFixed(0) + 'px');
-        p.style.animationDelay = (k * 0.1).toFixed(2) + 's';
-        sm.appendChild(p);
-      }
-      setTimeout(function(){ sm.innerHTML = ''; }, 2700);
-    }
-    lit--;
-    if (lit <= 0) setTimeout(celebrate, 700);
-  }
-
-  function celebrate(){
-    if (cakeSt.classList.contains('done')) return;
-    cakeSt.classList.add('done');
-    for (var i = 0; i < 16; i++) {
-      var s = document.createElement('i');
-      s.className = 'spark';
-      s.style.left = (6 + Math.random() * 88).toFixed(1) + '%';
-      s.style.top  = (24 + Math.random() * 52).toFixed(1) + '%';
-      s.style.setProperty('--sz', (3 + Math.random() * 5).toFixed(1) + 'px');
-      s.style.animationDelay = (Math.random() * 1.8).toFixed(2) + 's';
-      cakeSt.appendChild(s);
-    }
-  }
-
-  function resetCake(){
-    cakeSt.classList.remove('done');
-    document.body.classList.remove('tapped');
-    var sp = cakeSt.querySelectorAll('.spark');
-    for (var i = 0; i < sp.length; i++) sp[i].parentNode.removeChild(sp[i]);
-    buildCandles();
-  }
-
-  toCake.addEventListener('click', function(){
-    if (cake.classList.contains('on')) return;
+  toBouquet.addEventListener('click', function(){
+    if (bouquet.classList.contains('on')) return;
     letter.classList.add('closing');
     setTimeout(function(){
       letter.classList.remove('on');
       letter.classList.remove('closing');
-      if (!cWrap.children.length) buildCandles();
-      cake.setAttribute('aria-hidden','false');
-      cake.classList.add('on');
+      bouquet.setAttribute('aria-hidden','false');
+      bouquet.classList.add('on');
       window.scrollTo(0, 0);
     }, 430);
   });
 
   backBtn.addEventListener('click', function(){
-    cake.setAttribute('aria-hidden','true');
-    cake.classList.remove('on');
+    bouquet.setAttribute('aria-hidden','true');
+    bouquet.classList.remove('on');
     letter.classList.add('on');
-    resetCake();
     window.scrollTo(0, 0);
   });
 

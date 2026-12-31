@@ -3,24 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
 <meta name="format-detection" content="telephone=no">
 <title>Maryam 🌹</title>
 <meta name="description" content="">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maryam 🌹">
 <meta property="og:description" content="">
-<meta property="og:url" content="https://am9161290-oss.github.io/maryam/?v=1">
-<meta property="og:image" content="https://am9161290-oss.github.io/maryam/og.jpg">
+<meta property="og:url" content="https://am9161290-oss.github.io/maryam/?v=9">
+<meta property="og:image" content="https://am9161290-oss.github.io/maryam/og2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Maryam 🌹">
-<meta name="twitter:image" content="https://am9161290-oss.github.io/maryam/og.jpg">
+<meta name="twitter:image" content="https://am9161290-oss.github.io/maryam/og2.jpg">
 <meta name="theme-color" content="#080507">
 <link rel="preload" href="amiri.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="cake.jpg" as="image">
 <link rel="preload" href="rose.jpg" as="image">
 <link rel="preload" href="paper.jpg" as="image">
 <style>
+:root{color-scheme:only light}
 @font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;
   src:url('amiri.woff') format('woff');}
 
@@ -48,7 +51,8 @@ body.locked{overflow:hidden}
 /* ---------- lock ---------- */
 #lock{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;
   padding:24px;transition:opacity .55s ease, transform .55s ease}
-#lock.gone{opacity:0;transform:scale(1.04);pointer-events:none}
+#lock.gone{opacity:0;transform:scale(1.04);pointer-events:none;visibility:hidden;
+  transition:opacity .55s ease,transform .55s ease,visibility 0s linear .6s}
 .lockRose{position:absolute;left:50%;bottom:-16%;width:96vw;max-width:520px;transform:translateX(-50%);
   -webkit-mask-image:radial-gradient(closest-side ellipse at 50% 50%,#000 86%,rgba(0,0,0,0) 100%);
   mask-image:radial-gradient(closest-side ellipse at 50% 50%,#000 86%,rgba(0,0,0,0) 100%);
@@ -81,7 +85,6 @@ body.locked{overflow:hidden}
   box-shadow:0 10px 26px rgba(170,20,40,.38),inset 0 1px 0 rgba(255,255,255,.18);
   transition:transform .15s ease,filter .2s}
 #openBtn:active{transform:scale(.975);filter:brightness(1.1)}
-.hint{margin-top:14px;font-size:13.5px;color:rgba(255,246,235,.42);letter-spacing:.01em}
 #err{min-height:22px;margin-top:8px;font-size:14px;color:#f3a9ab;opacity:0;transition:opacity .3s}
 #err.on{opacity:1}
 
@@ -155,7 +158,7 @@ body.locked{overflow:hidden}
 .paperWrap{position:relative;padding:0 12px;margin-top:-24px}
 .paper{position:relative;margin:0 auto;max-width:560px;padding:38px 24px 46px;border-radius:5px;
   background:#f0e1c6 url('paper.jpg') center/cover;
-  color:#3c2b1f;
+  color:#241708;
   box-shadow:0 28px 60px rgba(0,0,0,.72),0 2px 10px rgba(0,0,0,.4),inset 0 0 60px rgba(150,110,60,.20);
   opacity:0;transform:translateY(22px) scale(.985);
   transition:opacity 1.2s ease .25s,transform 1.2s cubic-bezier(.2,.8,.25,1) .25s}
@@ -166,20 +169,117 @@ body.locked{overflow:hidden}
     linear-gradient(180deg,rgba(120,80,40,.10),rgba(0,0,0,0) 6%,rgba(0,0,0,0) 94%,rgba(120,80,40,.12))}
 .paper::after{content:"";position:absolute;inset:0;border-radius:5px;pointer-events:none;opacity:.5;
   background:linear-gradient(180deg,rgba(0,0,0,0) 49.6%,rgba(140,100,60,.13) 50%,rgba(255,255,255,.25) 50.4%,rgba(0,0,0,0) 51%)}
-.to{font-size:clamp(19px,5.2vw,23px);color:#7a3a2c;letter-spacing:.01em;margin:0 0 22px;
+.to{font-size:clamp(19px,5.2vw,23px);color:#6b2417;letter-spacing:.01em;margin:0 0 22px;
   text-align:center;opacity:.95}
-.to span{display:inline-block;border-bottom:1px solid rgba(122,58,44,.28);padding:0 14px 3px}
-.letter{font-size:clamp(17px,4.5vw,19.5px);line-height:2.05;color:#3a2a1e}
+.to span{display:inline-block;border-bottom:1px solid rgba(107,36,23,.35);padding:0 14px 3px}
+.letter{font-size:clamp(17px,4.5vw,19.5px);line-height:2.05;color:#241708;text-shadow:0 1px 0 rgba(255,255,255,.32)}
 .letter p{margin:0 0 1.15em;text-align:right;
   opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
 #letter.on .letter p{opacity:1;transform:none}
-.letter p:first-child{font-size:1.1em;color:#7a3a2c}
-.letter .end{margin:1.5em 0 0;text-align:center;font-size:1.12em;color:#7a3a2c;line-height:1.9}
-.letter .end .heart{display:block;margin-top:.35em;font-size:1.25em;color:#a51b2c}
-.sig{display:flex;justify-content:center;margin-top:30px}
-.sig .wax2{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:19px;color:#f9e6c6;
-  background:radial-gradient(circle at 33% 27%,#c22c3e,#8b1020 56%,#530810 100%);
-  box-shadow:0 6px 16px rgba(0,0,0,.4),inset 0 -3px 8px rgba(0,0,0,.45),inset 0 3px 6px rgba(255,170,170,.22)}
+.letter p:first-child{font-size:1.06em;color:#6b2417}
+.letter .end{margin:1.4em 0 0;text-align:center;font-size:1.1em;color:#6b2417;line-height:1.9}
+
+/* ---------- heart button ---------- */
+.heartBtn{display:grid;place-items:center;position:relative;margin:34px auto 2px;width:66px;height:66px;
+  border:0;padding:0;border-radius:50%;cursor:pointer;-webkit-appearance:none;appearance:none;
+  background:radial-gradient(circle at 34% 27%,#d63b4d,#a3162a 54%,#690a16 100%);
+  box-shadow:0 12px 28px rgba(150,14,30,.55),inset 0 -4px 10px rgba(0,0,0,.45),inset 0 4px 9px rgba(255,175,175,.30);
+  animation:heartBeat 3s ease-in-out infinite;transition:transform .18s ease;
+  -webkit-tap-highlight-color:transparent}
+.heartBtn svg{width:31px;height:31px;fill:#ffe9d4;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.heartBtn:active{transform:scale(.93)}
+.heartBtn::after{content:"";position:absolute;inset:-9px;border-radius:50%;
+  border:1px solid rgba(224,96,116,.4);animation:heartRing 3s ease-out infinite;pointer-events:none}
+@keyframes heartBeat{0%,100%{transform:scale(1)}9%{transform:scale(1.07)}18%{transform:scale(1)}27%{transform:scale(1.04)}36%{transform:scale(1)}}
+@keyframes heartRing{0%,58%{opacity:0;transform:scale(.92)}70%{opacity:.6}100%{opacity:0;transform:scale(1.22)}}
+
+/* ---------- birthday cake ---------- */
+#cake{display:none;position:relative;z-index:12;box-sizing:border-box;min-height:100vh;min-height:100svh;
+  padding:14px 14px calc(26px + env(safe-area-inset-bottom));
+  flex-direction:column;align-items:center;justify-content:center;gap:8px}
+#cake.on{display:flex}
+#letter.closing{opacity:0;transform:scale(.985);transition:opacity .42s ease,transform .42s ease}
+.cakeStage{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;
+  width:100%;max-width:440px;animation:cakeIn .9s cubic-bezier(.2,.8,.25,1) both}
+@keyframes cakeIn{from{opacity:0;transform:translateY(16px) scale(.975)}to{opacity:1;transform:none}}
+.cakeFrame{position:relative;width:106%;margin-inline:-3%;font-size:clamp(9px,2.7vw,14px)}
+.cakeGlow{position:absolute;left:-10%;right:-10%;top:0;bottom:6%;border-radius:50%;z-index:0;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(180,45,42,.24),rgba(110,18,28,.09) 56%,rgba(0,0,0,0) 78%);
+  transition:background 1.4s ease}
+.cakePhoto{position:relative;z-index:1;display:block;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%),
+    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%),
+    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 5%,#000 95%,rgba(0,0,0,0) 100%);
+  mask-composite:intersect}
+
+.topper{position:absolute;left:50%;top:48.6%;width:27%;height:14.6%;
+  transform:translate(-50%,-100%);z-index:1;pointer-events:none}
+.topperCard{position:absolute;inset:0 0 19% 0;border-radius:3px;display:grid;place-items:center;
+  background:linear-gradient(180deg,#fffbf3,#f4e6c8 55%,#e9d6b2),
+    repeating-linear-gradient(90deg,rgba(160,120,70,.05) 0 2px,rgba(0,0,0,0) 2px 5px);
+  background-blend-mode:normal,multiply;
+  box-shadow:0 6px 14px rgba(0,0,0,.5),inset 0 0 0 1px rgba(150,110,70,.45);
+  transform:rotate(-2.2deg)}
+.topperCard span{font-size:1.34em;line-height:1;color:#6b2417;white-space:nowrap}
+.topperStick{position:absolute;bottom:0;width:2px;height:36%;border-radius:1px;
+  background:linear-gradient(90deg,#7d6436,#f0dcae,#7d6436)}
+.topperStick.l{left:33%}
+.topperStick.r{right:33%}
+
+.candle{position:absolute;width:1.75%;height:15%;transform:translate(-50%,-100%);z-index:5;
+  background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none;
+  touch-action:manipulation}
+.candle .stick{position:absolute;left:0;right:0;top:28%;bottom:0;border-radius:2px 2px 1px 1px;
+  background:linear-gradient(90deg,#9b855f 0%,#d9c39a 18%,#f6e8cd 38%,#fef8ea 52%,#eddbb8 70%,#bda87f 88%,#8a7454 100%);
+  box-shadow:0 1px 5px rgba(0,0,0,.5),inset 0 0 5px rgba(255,225,170,.45)}
+.candle .stick::before{content:"";position:absolute;left:-16%;right:-16%;top:-3px;height:6px;border-radius:50%;
+  background:linear-gradient(180deg,#fffaf2,#d3bf9e);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.candle .wick{position:absolute;left:50%;top:19%;width:2px;height:12%;transform:translateX(-50%);
+  background:linear-gradient(180deg,#1a140f,#0a0705);border-radius:1px;z-index:2}
+.candle .flame{position:absolute;left:50%;bottom:65%;width:275%;transform:translateX(-50%);
+  transform-origin:50% 90%;pointer-events:none;transition:opacity .5s ease,transform .5s ease}
+.candle .flame img{display:block;width:100%;height:auto;transform-origin:50% 92%;
+  animation:flick 2.4s ease-in-out infinite}
+@keyframes flick{0%,100%{transform:scale(1) rotate(-1.2deg);opacity:1}
+  30%{transform:scale(1.05,1.08) rotate(1.4deg);opacity:.94}
+  58%{transform:scale(.96,1.01) rotate(-2.2deg);opacity:1}
+  80%{transform:scale(1.02,.98) rotate(.8deg)}}
+.candle .base{position:absolute;left:50%;bottom:-3%;width:320%;height:24%;transform:translateX(-50%);
+  border-radius:50%;pointer-events:none;filter:blur(.6px);
+  background:radial-gradient(closest-side,rgba(28,10,6,.6),rgba(28,10,6,0) 76%)}
+.candle .pool{position:absolute;left:50%;bottom:-9%;width:620%;height:105%;transform:translateX(-50%);
+  border-radius:50%;mix-blend-mode:screen;pointer-events:none;transition:opacity .8s ease;
+  background:radial-gradient(closest-side,rgba(255,180,95,.55),rgba(255,150,70,.17) 46%,rgba(255,140,60,0) 78%)}
+.candle .smoke{position:absolute;left:50%;bottom:65%;width:1px;height:1px;pointer-events:none}
+.candle .ring{position:absolute;left:50%;bottom:-9%;width:440%;height:66%;transform:translateX(-50%);
+  border-radius:50%;border:1px solid rgba(255,206,152,.5);opacity:0;pointer-events:none;
+  animation:ringPulse 3.6s ease-out infinite;animation-delay:var(--d,0s)}
+@keyframes ringPulse{0%{opacity:0;transform:translateX(-50%) scale(.62)}16%{opacity:.62}
+  60%{opacity:0;transform:translateX(-50%) scale(1.5)}100%{opacity:0}}
+body.tapped .ring{animation:none;opacity:0}
+.candle.out .flame{opacity:0;transform:translateX(-50%) scale(.3) translateY(4px)}
+.candle.out .pool{opacity:0}
+.puff{position:absolute;left:0;bottom:0;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,rgba(228,222,214,.8),rgba(200,193,186,0) 72%);
+  filter:blur(1.4px);animation:smokeUp 2.1s ease-out forwards}
+@keyframes smokeUp{0%{opacity:0;transform:translate(-50%,0) scale(.55)}
+  15%{opacity:.8}100%{opacity:0;transform:translate(calc(-50% + var(--sx,6px)),-340%) scale(2.1)}}
+
+.cakeLine{margin:0;text-align:center;font-size:clamp(16px,4.6vw,20px);color:#ffe9d2;
+  opacity:0;transform:translateY(10px);transition:opacity 1s ease .3s,transform 1s ease .3s;
+  text-shadow:0 0 18px rgba(255,150,90,.5),0 2px 10px rgba(0,0,0,.7)}
+.cakeStage.done .cakeLine{opacity:1;transform:none}
+.cakeStage.done .cakeGlow{background:radial-gradient(closest-side,rgba(255,168,98,.32),rgba(150,40,40,.12) 58%,rgba(0,0,0,0) 80%)}
+.backBtn{margin-top:2px;padding:9px 20px;border-radius:999px;font-family:inherit;font-size:14px;
+  color:rgba(255,240,225,.78);background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.13);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.backBtn:active{background:rgba(255,255,255,.12)}
+.spark{position:absolute;width:var(--sz,4px);height:var(--sz,4px);border-radius:50%;z-index:4;
+  background:radial-gradient(circle,#ffe6b8,rgba(255,190,120,0) 70%);
+  animation:sparkle 2.6s ease-in-out infinite;pointer-events:none;opacity:0}
+@keyframes sparkle{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:.95;transform:scale(1)}}
 
 /* ---------- petals ---------- */
 #petals,#petalsFar{position:fixed;inset:0;pointer-events:none;overflow:hidden}
@@ -203,6 +303,7 @@ body.locked{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   .petal{display:none}
   .env,.peek,.flap,.paper,.hero img{transition:none!important}
+  .candle .flame img,.candle .ring,.heartBtn,.heartBtn::after,.cakeStage{animation:none!important}
 }
 </style>
 </head>
@@ -217,7 +318,6 @@ body.locked{overflow:hidden}
     <input id="pw" type="tel" inputmode="numeric" autocomplete="off" autocapitalize="off"
            spellcheck="false" maxlength="6" placeholder="••••••" aria-label="كلمة السر">
     <button id="openBtn" type="button">افتح</button>
-    <div class="hint">تاريخ ميلادك</div>
     <div id="err" role="status" aria-live="polite"></div>
   </div>
 </div>
@@ -248,17 +348,34 @@ body.locked{overflow:hidden}
     <div class="paper">
       <div class="to"><span>إلى مريم</span></div>
       <div class="letter">
-        <p>حبيبتي،</p>
-        <p>لو كان بإيدي أختار أجمل صدفة بحياتي، بكل مرة رح أختار اليوم اللي عرفتك فيه.</p>
-        <p>بحب تفاصيلك الصغيرة، ضحكتك، حكيك، وحتى اللحظات العادية اللي بتصير مميزة بس لأنك فيها.</p>
-        <p>بتمنالك سنة تشبه قلبك، مليانة حب وفرح وأمنيات بتتحقق. وأتمنى أضل جنبك بكل أعياد ميلادك الجاية، ونكبر سوا ونعيش كل الأشياء اللي منحلم فيها.</p>
-        <p>كل سنة وإنتِ أجمل جزء من أيامي.<br>بحبك</p>
-        <p class="end">خلينا نرجع لأحلى ذكرياتنا<span class="heart"><svg class="ico ico-end" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.9C6.5 17.1 3 13.6 3 9.8 3 7.1 5.1 4.9 7.7 4.9c1.8 0 3.3 1 4.3 2.6 1-1.6 2.5-2.6 4.3-2.6C18.9 4.9 21 7.1 21 9.8c0 3.8-3.5 7.3-9 11.1z"/></svg></span></p>
+        <p>لو كان بإيدي أختار أجمل صدفة في حياتي، كل مرة هختار اليوم اللي عرفتك فيه.</p>
+        <p>بحب تفاصيلك الصغيرة، ضحكتك وحكاياتك، وكمان اللحظات العادية اللي بتبقى مميزة عشان إنتي فيها.</p>
+        <p>بتمنلك سنة تشبه قلبك، مليانة حب وفرح وأمنيات، وأتمنى أفضل جنبك بكل أعياد ميلادك الجاية، ونكبر سوا ونعيش كل الحاجات الحلوة اللي بنحلم بيها.</p>
+        <p>كل سنة وإنت أجمل حاجة في حياتي.<br>بحبك</p>
+        <p class="end">وخلينا نرجع لأحلى ذكرياتنا ♡</p>
       </div>
-      <div class="sig"><div class="wax2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.9C6.5 17.1 3 13.6 3 9.8 3 7.1 5.1 4.9 7.7 4.9c1.8 0 3.3 1 4.3 2.6 1-1.6 2.5-2.6 4.3-2.6C18.9 4.9 21 7.1 21 9.8c0 3.8-3.5 7.3-9 11.1z"/></svg></div></div>
+      <button class="heartBtn" id="toCake" type="button" aria-label="افتحي التورتة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.9C6.5 17.1 3 13.6 3 9.8 3 7.1 5.1 4.9 7.7 4.9c1.8 0 3.3 1 4.3 2.6 1-1.6 2.5-2.6 4.3-2.6C18.9 4.9 21 7.1 21 9.8c0 3.8-3.5 7.3-9 11.1z"/></svg>
+      </button>
     </div>
   </div>
 </main>
+
+<section id="cake" aria-hidden="true">
+  <div class="cakeStage" id="cakeStage">
+    <div class="cakeFrame">
+      <div class="cakeGlow"></div>
+      <img class="cakePhoto" src="cake.jpg" alt="">
+      <div class="topper" aria-hidden="true">
+        <span class="topperStick l"></span><span class="topperStick r"></span>
+        <div class="topperCard"><span>مريم و أنس</span></div>
+      </div>
+      <div class="candles" id="candles"></div>
+    </div>
+    <p class="cakeLine" id="cakeLine">كل سنة وإنتي طيبة يا مريم 🤍</p>
+    <button class="backBtn" id="backBtn" type="button">رجوع للرسالة</button>
+  </div>
+</section>
 
 <script>
 (function(){
@@ -360,6 +477,108 @@ body.locked{overflow:hidden}
   });
   stage.addEventListener('click', showLetter);
   document.addEventListener('keydown', function(e){ if (done) return; if (e.key === 'Enter' && document.activeElement !== pw) showLetter(); });
+
+  /* ---------- birthday cake ---------- */
+  var cake    = document.getElementById('cake');
+  var cakeSt  = document.getElementById('cakeStage');
+  var cWrap   = document.getElementById('candles');
+  var cakeLine= document.getElementById('cakeLine');
+  var backBtn = document.getElementById('backBtn');
+  var toCake  = document.getElementById('toCake');
+  var CANDLES = [
+    {x:17.5, y:50.6, h:11.4},
+    {x:27.0, y:49.6, h:12.4},
+    {x:34.0, y:49.2, h:13.0},
+    {x:66.0, y:49.2, h:13.0},
+    {x:73.0, y:49.6, h:12.4},
+    {x:82.5, y:50.6, h:11.4}
+  ];
+  var lit = 0;
+
+  function buildCandles(){
+    cWrap.innerHTML = '';
+    lit = 0;
+    for (var i = 0; i < CANDLES.length; i++) {
+      var c = CANDLES[i];
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'candle';
+      b.style.left   = c.x + '%';
+      b.style.top    = c.y + '%';
+      b.style.height = c.h + '%';
+      b.style.setProperty('--d', (i * 0.34).toFixed(2) + 's');
+      b.setAttribute('aria-label', 'اطفي الشمعة');
+      b.innerHTML = '<span class="pool"></span><span class="base"></span><span class="stick"></span><span class="wick"></span>' +
+        '<span class="flame"><img src="flame.png" alt="" draggable="false"></span>' +
+        '<span class="smoke"></span><span class="ring"></span>';
+      b.addEventListener('click', function(ev){ ev.preventDefault(); blow(this); });
+      cWrap.appendChild(b);
+      lit++;
+    }
+  }
+
+  function blow(el){
+    if (!el || el.classList.contains('out')) return;
+    el.classList.add('out');
+    document.body.classList.add('tapped');
+    var sm = el.querySelector('.smoke');
+    if (sm) {
+      for (var k = 0; k < 5; k++) {
+        var p = document.createElement('i');
+        var sz = 7 + Math.random() * 8;
+        p.className = 'puff';
+        p.style.width = sz.toFixed(0) + 'px';
+        p.style.height = sz.toFixed(0) + 'px';
+        p.style.setProperty('--sx', (Math.random() * 26 - 13).toFixed(0) + 'px');
+        p.style.animationDelay = (k * 0.1).toFixed(2) + 's';
+        sm.appendChild(p);
+      }
+      setTimeout(function(){ sm.innerHTML = ''; }, 2700);
+    }
+    lit--;
+    if (lit <= 0) setTimeout(celebrate, 700);
+  }
+
+  function celebrate(){
+    if (cakeSt.classList.contains('done')) return;
+    cakeSt.classList.add('done');
+    for (var i = 0; i < 16; i++) {
+      var s = document.createElement('i');
+      s.className = 'spark';
+      s.style.left = (6 + Math.random() * 88).toFixed(1) + '%';
+      s.style.top  = (24 + Math.random() * 52).toFixed(1) + '%';
+      s.style.setProperty('--sz', (3 + Math.random() * 5).toFixed(1) + 'px');
+      s.style.animationDelay = (Math.random() * 1.8).toFixed(2) + 's';
+      cakeSt.appendChild(s);
+    }
+  }
+
+  function resetCake(){
+    cakeSt.classList.remove('done');
+    document.body.classList.remove('tapped');
+    var sp = cakeSt.querySelectorAll('.spark');
+    for (var i = 0; i < sp.length; i++) sp[i].parentNode.removeChild(sp[i]);
+    buildCandles();
+  }
+
+  toCake.addEventListener('click', function(){
+    if (cake.classList.contains('on')) return;
+    letter.classList.add('closing');
+    setTimeout(function(){
+      letter.classList.remove('on');
+      letter.classList.remove('closing');
+      if (!cWrap.children.length) buildCandles();
+      cake.classList.add('on');
+      window.scrollTo(0, 0);
+    }, 430);
+  });
+
+  backBtn.addEventListener('click', function(){
+    cake.classList.remove('on');
+    letter.classList.add('on');
+    resetCake();
+    window.scrollTo(0, 0);
+  });
 
   var opened = false;
   try { opened = sessionStorage.getItem('maryam_opened') === '1'; } catch(e) {}
